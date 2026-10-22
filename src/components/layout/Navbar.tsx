@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { ThemeToggle } from "@/components/ui/ThemeToggle";
 
 const LINKS = [
@@ -15,6 +15,23 @@ const LINKS = [
 export function Header() {
   const [open, setOpen] = useState(false);
   const links = LINKS;
+  const [active, setActive] = useState("");
+
+  useEffect(() => {
+    const ids = links.map((l) => l.href.replace("/#", ""));
+    const update = () => {
+      const line = window.innerHeight * 0.35;
+      let current = "";
+      for (const id of ids) {
+        const el = document.getElementById(id);
+        if (el && el.getBoundingClientRect().top <= line) current = id;
+      }
+      setActive(current);
+    };
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    return () => window.removeEventListener("scroll", update);
+  }, [links]);
 
   return (
     <header className="no-print sticky top-0 z-50 border-b border-[var(--border)] bg-[color-mix(in_srgb,var(--bg)_82%,transparent)] backdrop-blur-md">
@@ -25,7 +42,16 @@ export function Header() {
 
         <nav aria-label="Principal" className="hidden items-center gap-7 md:flex">
           {links.map((l) => (
-            <a key={l.href} href={l.href} className="py-2 text-[var(--text-2)] transition-colors hover:text-[var(--text-1)]">
+            <a
+              key={l.href}
+              href={l.href}
+              aria-current={active === l.href.replace("/#", "") ? "true" : undefined}
+              className={`border-b-2 py-2 transition-colors hover:text-[var(--text-1)] ${
+                active === l.href.replace("/#", "")
+                  ? "border-[var(--accent)] text-[var(--text-1)]"
+                  : "border-transparent text-[var(--text-2)]"
+              }`}
+            >
               {l.label}
             </a>
           ))}

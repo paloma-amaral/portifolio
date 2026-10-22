@@ -32,7 +32,11 @@ export function HeroSection() {
             {HERO.sub}
           </p>
 
-          <div className="rise mt-9 flex flex-wrap gap-3" style={{ animationDelay: "0.4s" }}>
+          <p className="rise mt-6 text-[var(--text-2)]" style={{ animationDelay: "0.35s" }}>
+            Pitangueiras, SP · CLT ou PJ · presencial, híbrido ou remoto
+          </p>
+
+          <div className="rise mt-6 flex flex-wrap gap-3" style={{ animationDelay: "0.4s" }}>
             <a href="#projeto" className="btn-primary">
               Ver o projeto
             </a>
@@ -73,7 +77,7 @@ export function HeroSection() {
             </div>
           </Tilt>
           <p className="mt-24 text-xs text-[var(--text-3)] sm:mt-28">
-            Ilustração da interface. Capturas do ambiente de demonstração, com dados fictícios, ficam na seção do projeto.
+            Ilustração da interface do sistema.
           </p>
         </div>
       </div>
