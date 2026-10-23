@@ -4,6 +4,7 @@ import { SYSTEM_CASE as S, SYSTEM_FACTS, SYSTEM_SCREENS } from "@/lib/content";
 import { Reveal, SpotCard } from "@/components/ui/motion";
 import { SectionHead } from "@/components/ui/SectionHead";
 import { ScreenCarousel } from "./ScreenCarousel";
+import { SystemInside } from "./SystemInside";
 
 /* Capturas do ambiente de demonstração (dados fictícios): public/images/sistema/
  * nomeadas 1-*.webp … 4-*.webp, na ordem das telas. Sem arquivo, mostra a ilustração. */
@@ -74,6 +75,8 @@ export function SystemCaseSection() {
         )}
       </Reveal>
 
+      <SystemInside />
+
       <div className="grid gap-4 lg:grid-cols-3">
         <Reveal>
           <SpotCard className="h-full p-6">
@@ -86,7 +89,6 @@ export function SystemCaseSection() {
                 </div>
               ))}
             </dl>
-            <p className="mt-5 text-[var(--text-2)]">{S.how}</p>
           </SpotCard>
         </Reveal>
         <Reveal delay={0.1}>
