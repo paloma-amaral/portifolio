@@ -25,7 +25,7 @@ export default function CurriculoPage() {
         <h1 className="font-display font-bold text-3xl">{SITE.name.toUpperCase()}</h1>
         <p className="text-lg">{SITE.cvRole}</p>
         <p className="text-[var(--text-2)]">
-          {SITE.location} |{" "}
+          {SITE.location} (mudança em andamento) |{" "}
           <a className="link-accent" href={`mailto:${SITE.email}`}>
             {SITE.email}
           </a>
@@ -54,6 +54,11 @@ export default function CurriculoPage() {
       </section>
 
       <section className="mb-6">
+        <h2 className={H2}>Objetivo</h2>
+        <p>{CV.objective}</p>
+      </section>
+
+      <section className="mb-6">
         <h2 className={H2}>Experiência Profissional</h2>
         {CV.experience.map((job) => (
           <div key={job.title} className="cv-job mb-4">
@@ -62,13 +67,24 @@ export default function CurriculoPage() {
               {job.org}
               {job.period && ` | ${job.period}`}
             </p>
-            <ul className="list-disc pl-5 mt-1 space-y-1">
-              {job.bullets.map((b) => (
-                <li key={b}>{b}</li>
-              ))}
-            </ul>
+            {job.bullets.length > 0 && (
+              <ul className="list-disc pl-5 mt-1 space-y-1">
+                {job.bullets.map((b) => (
+                  <li key={b}>{b}</li>
+                ))}
+              </ul>
+            )}
           </div>
         ))}
+      </section>
+
+      <section className="mb-6">
+        <h2 className={H2}>Projetos</h2>
+        <ul className="list-disc pl-5 space-y-1">
+          {CV.projects.map((p) => (
+            <li key={p}>{p}</li>
+          ))}
+        </ul>
       </section>
 
       <section className="mb-6">

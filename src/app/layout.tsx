@@ -14,7 +14,7 @@ const spaceGrotesk = Space_Grotesk({
 
 const TITLE = `${SITE.name} | ${SITE.role}`;
 const DESCRIPTION =
-  "Analista financeiro e de processos e estudante de Engenharia de Software (UNAERP). Financeiro e fiscal de 5 empresas e sistema de gestão próprio em produção. Pitangueiras, SP.";
+  "Analista financeiro e de processos e estudante de Engenharia de Software (UNAERP). Financeiro de 5 empresas e sistema de gestão próprio em produção. Ribeirão Preto, SP.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -59,7 +59,7 @@ const personJsonLd = {
   ],
   address: {
     "@type": "PostalAddress",
-    addressLocality: "Pitangueiras",
+    addressLocality: "Ribeirão Preto",
     addressRegion: "SP",
     addressCountry: "BR",
   },

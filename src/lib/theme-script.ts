@@ -8,7 +8,7 @@ export const themeScript = `
   try {
     var saved = localStorage.getItem('portfolio-theme');
     var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-    var theme = saved || (prefersDark ? 'dark' : 'light');
+    var theme = saved || 'light';
     root.classList.add(theme);
     root.classList.remove(theme === 'dark' ? 'light' : 'dark');
   } catch (e) {}

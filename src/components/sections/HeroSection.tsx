@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { HERO, STACK } from "@/lib/content";
+import { HERO, SITE, STACK } from "@/lib/content";
 import { Art } from "@/components/ui/Art";
 import { Browser, Phone } from "@/components/ui/Device";
 import { Tilt } from "@/components/ui/motion";
@@ -20,7 +20,7 @@ export function HeroSection() {
           <h1 id="titulo-principal" className="rise display-xl" style={{ animationDelay: "0.12s" }}>
             Paloma
             <br />
-            <span className="text-grad">Amaral</span>
+            <span className="text-[var(--accent)]">Amaral</span>
           </h1>
           <p
             className="rise mt-6 font-display text-xl font-medium tracking-tight sm:text-2xl"
@@ -33,7 +33,7 @@ export function HeroSection() {
           </p>
 
           <p className="rise mt-6 text-[var(--text-2)]" style={{ animationDelay: "0.35s" }}>
-            Pitangueiras, SP · CLT ou PJ · presencial, híbrido ou remoto
+            {SITE.location} · CLT ou PJ · presencial, híbrido ou home office
           </p>
 
           <div className="rise mt-6 flex flex-wrap gap-3" style={{ animationDelay: "0.4s" }}>
@@ -54,10 +54,10 @@ export function HeroSection() {
             <div className="relative ml-auto w-[78%] overflow-hidden rounded-[28px] border border-[var(--border)] bg-[var(--bg-3)]">
               <div className="absolute inset-0 bg-[var(--grad)] opacity-25" aria-hidden="true" />
               <Image
-                src="/images/paloma-retrato.webp"
+                src="/images/paloma-retrato-2.webp"
                 alt="Foto de Paloma Amaral"
-                width={800}
-                height={1000}
+                width={900}
+                height={1057}
                 sizes="(min-width: 640px) 300px, 240px"
                 priority
                 className="relative block h-auto w-full"
