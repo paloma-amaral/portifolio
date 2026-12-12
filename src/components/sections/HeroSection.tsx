@@ -1,11 +1,9 @@
 import Image from "next/image";
-import { HERO, SITE, STACK } from "@/lib/content";
+import { HERO, SITE } from "@/lib/content";
 import { Tilt } from "@/components/ui/motion";
 import Link from "next/link";
 
 export function HeroSection() {
-  const stack = [...STACK, ...STACK];
-
   return (
     <section id="inicio" aria-labelledby="titulo-principal" className="relative">
       <div className="aurora" aria-hidden="true" />
@@ -66,22 +64,6 @@ export function HeroSection() {
         </div>
       </div>
 
-      <div className="marquee" aria-label="Tecnologias usadas nos meus projetos">
-        <div className="marquee-track">
-          {stack.map((t, i) => (
-            <span
-              key={`${t}-${i}`}
-              aria-hidden={i >= STACK.length}
-              className="flex items-center gap-8 px-4 py-4 font-display text-lg font-semibold text-[var(--text-2)]"
-            >
-              {t}
-              <span aria-hidden="true" className="text-[var(--accent)]">
-                ◆
-              </span>
-            </span>
-          ))}
-        </div>
-      </div>
     </section>
   );
 }
