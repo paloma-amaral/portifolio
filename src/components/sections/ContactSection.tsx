@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { CONTACT, SITE } from "@/lib/content";
 import { Reveal } from "@/components/ui/motion";
+import { CopyEmail } from "@/components/ui/CopyEmail";
 
 export function ContactLinks() {
   return (
@@ -55,6 +56,7 @@ export function ContactSection() {
           <Link href="/curriculo" className="btn-secondary">
             Ver currículo
           </Link>
+          <CopyEmail email={SITE.email} />
         </div>
         <div className="relative">
           <ContactLinks />

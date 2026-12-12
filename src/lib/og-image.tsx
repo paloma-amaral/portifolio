@@ -20,7 +20,7 @@ export function renderOgImage() {
           Analista Financeiro e de Processos
         </div>
         <div style={{ fontSize: 28, marginTop: 40, color: "#9b948d" }}>
-          Financeiro e fiscal de 5 empresas · sistema de gestão em produção
+          Financeiro de 5 empresas · sistema de gestão em produção
         </div>
       </div>
     ),
