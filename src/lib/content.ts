@@ -10,7 +10,7 @@ export const SITE = {
   cvRole: "Analista Financeiro e de Processos | ERP e Sistemas de Gestão",
   email: "palomaamaral028@gmail.com",
   location: "Ribeirão Preto, SP",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://paloma-amaral.vercel.app",
   // Renderizados somente quando houver URL confirmada.
   linkedin: "https://www.linkedin.com/in/palomadias028/" as string,
   github: "" as string,
