@@ -1,17 +1,11 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Space_Grotesk } from "next/font/google";
+import { Inter } from "next/font/google";
 import { ThemeProvider } from "@/lib/theme-context";
 import { themeScript } from "@/lib/theme-script";
 import { SITE } from "@/lib/content";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  variable: "--font-space-grotesk",
-  display: "swap",
-});
-
 const TITLE = `${SITE.name} | ${SITE.role}`;
 const DESCRIPTION =
   "Analista financeiro e de processos e estudante de Engenharia de Software (UNAERP). Financeiro de 5 empresas e sistema de gestão próprio em produção. Ribeirão Preto, SP.";
@@ -35,9 +29,10 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
+  viewportFit: "cover",
   themeColor: [
-    { media: "(prefers-color-scheme: dark)", color: "#0e0d0c" },
-    { media: "(prefers-color-scheme: light)", color: "#f5f2ef" },
+    { media: "(prefers-color-scheme: dark)", color: "#121315" },
+    { media: "(prefers-color-scheme: light)", color: "#f7f6f3" },
   ],
 };
 
@@ -72,7 +67,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html
       lang="pt-BR"
-      className={`${inter.variable} ${spaceGrotesk.variable}`}
+      className={inter.variable}
       suppressHydrationWarning
     >
       <head>

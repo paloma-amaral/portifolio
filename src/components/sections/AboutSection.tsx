@@ -1,42 +1,45 @@
-import { ABOUT } from "@/lib/content";
-import { Reveal } from "@/components/ui/motion";
-import { SectionHead } from "@/components/ui/SectionHead";
+import { EDUCATION, SKILLS } from "@/lib/content";
 
 export function AboutSection() {
   return (
-    <section id="sobre" aria-labelledby="titulo-sobre" className="section-wrap section">
-      <SectionHead id="titulo-sobre" eyebrow="Sobre" title={ABOUT.title} />
-
-      <div className="grid gap-10">
-        <Reveal>
-          <div className="max-w-3xl space-y-4 text-lg">
-            {ABOUT.paragraphs.map((p) => (
-              <p key={p} className="text-[var(--text-2)] first:text-[var(--text-1)]">
-                {p}
-              </p>
-            ))}
+    <section id="formacao" aria-labelledby="titulo-formacao" className="section">
+      <div className="wrap sec">
+        <h2 id="titulo-formacao" className="h2">
+          Formação e competências
+        </h2>
+        <div className="grid gap-10 md:grid-cols-2 md:gap-12">
+          <div>
+            <h3 className="label mb-4">Formação</h3>
+            <ul className="space-y-4">
+              {EDUCATION.degrees.map((d) => (
+                <li key={d.title}>
+                  <p className="font-semibold leading-tight">{d.title}</p>
+                  <p className="text-sm text-[var(--text-2)]">{d.org}</p>
+                  <p className="text-sm text-[var(--text-3)]">{d.period}</p>
+                </li>
+              ))}
+            </ul>
+            <h3 className="label mb-3 mt-7">Cursos</h3>
+            <ul className="dash space-y-1 text-[var(--text-2)]">
+              {EDUCATION.courses.map((c) => (
+                <li key={c}>{c}</li>
+              ))}
+            </ul>
           </div>
-        </Reveal>
 
+          <div>
+            <h3 className="label mb-4">Competências</h3>
+            <dl className="space-y-4">
+              {SKILLS.map((g) => (
+                <div key={g.group}>
+                  <dt className="font-semibold">{g.group}</dt>
+                  <dd className="text-[var(--text-2)]">{g.items.join(", ")}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </div>
       </div>
-
-      <ul className="mt-12 grid gap-4 md:grid-cols-3">
-        {ABOUT.principles.map((p, i) => (
-          <li key={p.title}>
-            <Reveal delay={i * 0.08} className="h-full">
-              <div className="h-full rounded-3xl border border-[var(--border)] p-6">
-                <h3 className="font-display text-xl font-semibold">
-                  <span aria-hidden="true" className="mr-2 text-[var(--accent)]">
-                    ◆
-                  </span>
-                  {p.title}
-                </h3>
-                <p className="mt-2 text-[var(--text-2)]">{p.text}</p>
-              </div>
-            </Reveal>
-          </li>
-        ))}
-      </ul>
     </section>
   );
 }

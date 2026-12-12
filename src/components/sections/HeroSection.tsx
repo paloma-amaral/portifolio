@@ -1,69 +1,47 @@
 import Image from "next/image";
 import { HERO, SITE } from "@/lib/content";
-import { Tilt } from "@/components/ui/motion";
-import Link from "next/link";
 
 export function HeroSection() {
   return (
-    <section id="inicio" aria-labelledby="titulo-principal" className="relative">
-      <div className="aurora" aria-hidden="true" />
-
-      <div className="section-wrap relative grid gap-14 pb-16 pt-14 md:pt-20 lg:grid-cols-[1.4fr_1fr] lg:items-center lg:gap-10">
+    <section id="inicio" aria-labelledby="titulo-principal" className="wrap pb-12 pt-10 md:pb-16 md:pt-16">
+      <div className="grid grid-cols-[1fr_auto] items-start gap-x-5 gap-y-6 md:grid-cols-[1fr_200px] md:gap-x-16">
         <div>
-          <p className="rise label mb-5" style={{ animationDelay: "0.05s" }}>
-            {HERO.role}
-          </p>
-          <h1 id="titulo-principal" className="rise display-xl" style={{ animationDelay: "0.12s" }}>
-            Paloma
-            <br />
-            <span className="text-[var(--accent)]">Amaral</span>
+          <h1 id="titulo-principal" className="h1">
+            {SITE.name}
           </h1>
-          <p
-            className="rise mt-6 font-display text-xl font-medium tracking-tight sm:text-2xl"
-            style={{ animationDelay: "0.22s" }}
-          >
-            {HERO.tagline}
-          </p>
-          <p className="rise lead mt-3 max-w-xl" style={{ animationDelay: "0.3s" }}>
-            {HERO.sub}
-          </p>
+          <p className="mt-2 text-lg text-[var(--text-2)]">{HERO.role}</p>
+        </div>
 
-          <p className="rise mt-6 text-[var(--text-2)]" style={{ animationDelay: "0.35s" }}>
-            {SITE.location} · CLT ou PJ · presencial, híbrido ou home office
-          </p>
+        <div className="w-24 border border-[var(--border)] md:row-span-2 md:w-auto">
+          <Image
+            src="/images/paloma-retrato-2.webp"
+            alt="Foto de Paloma Amaral"
+            width={900}
+            height={1057}
+            sizes="(min-width: 768px) 200px, 96px"
+            priority
+            className="block aspect-[4/5] h-auto w-full object-cover"
+          />
+        </div>
 
-          <div className="rise mt-6 flex flex-wrap gap-3" style={{ animationDelay: "0.4s" }}>
-            <a href="#projeto" className="btn-primary">
-              Ver o projeto
+        <div className="col-span-2 md:col-span-1">
+          <p className="lead">{HERO.lead}</p>
+          <p className="mt-5 flex items-start gap-2.5 text-sm text-[var(--text-2)]">
+            <span aria-hidden="true" className="mark mt-1.5" />
+            <span>
+              {HERO.availability} · {SITE.location}
+            </span>
+          </p>
+          <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <a href="/Paloma-Amaral-Curriculo.pdf" download className="btn-primary">
+              Baixar currículo (PDF)
             </a>
-            <Link href="/curriculo" className="btn-secondary">
-              Ver currículo
-            </Link>
             <a href="#contato" className="btn-secondary">
-              Falar comigo
+              Entrar em contato
             </a>
           </div>
         </div>
-
-        <div className="rise relative mx-auto w-full max-w-xs sm:max-w-sm lg:ml-auto lg:mr-0" style={{ animationDelay: "0.25s" }}>
-          <Tilt className="relative">
-            <div className="relative ml-auto w-[78%] overflow-hidden rounded-[28px] border border-[var(--border)] bg-[var(--bg-3)]">
-              <div className="absolute inset-0 bg-[var(--grad)] opacity-25" aria-hidden="true" />
-              <Image
-                src="/images/paloma-retrato-2.webp"
-                alt="Foto de Paloma Amaral"
-                width={900}
-                height={1057}
-                sizes="(min-width: 640px) 300px, 240px"
-                priority
-                className="relative block h-auto w-full"
-              />
-            </div>
-
-          </Tilt>
-        </div>
       </div>
-
     </section>
   );
 }

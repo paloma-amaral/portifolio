@@ -1,11 +1,11 @@
 import { Header } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { HeroSection } from "@/components/sections/HeroSection";
-import { AboutSection } from "@/components/sections/AboutSection";
-import { SystemCaseSection } from "@/components/sections/SystemCaseSection";
+import { AgregoSection } from "@/components/sections/AgregoSection";
+import { ProjetosSection } from "@/components/sections/ProjetosSection";
+import { RotinaSection } from "@/components/sections/RotinaSection";
 import { TimelineSection } from "@/components/sections/TimelineSection";
-import { SkillsSection } from "@/components/sections/SkillsSection";
-import { EducationSection } from "@/components/sections/EducationSection";
+import { AboutSection } from "@/components/sections/AboutSection";
 import { ContactSection } from "@/components/sections/ContactSection";
 
 export default function HomePage() {
@@ -17,11 +17,11 @@ export default function HomePage() {
       <Header />
       <main id="conteudo" className="flex-1">
         <HeroSection />
-        <AboutSection />
-        <SystemCaseSection />
+        <AgregoSection />
+        <ProjetosSection />
+        <RotinaSection />
         <TimelineSection />
-        <SkillsSection />
-        <EducationSection />
+        <AboutSection />
         <ContactSection />
       </main>
       <Footer />

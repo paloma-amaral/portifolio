@@ -12,7 +12,7 @@ export function ThemeToggle() {
       id="theme-toggle"
       aria-label={isDark ? "Ativar tema claro" : "Ativar tema escuro"}
       onClick={toggleTheme}
-      className="w-11 h-11 rounded-full flex items-center justify-center border border-[var(--border)] bg-[var(--bg-2)] text-[var(--text-1)] cursor-pointer hover:border-[var(--accent)] transition-colors"
+      className="flex h-9 w-9 cursor-pointer items-center justify-center border border-[var(--border)] text-[var(--text-1)] transition-colors hover:border-[var(--text-1)]"
     >
       <svg
         width="18"
