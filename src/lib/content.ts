@@ -12,7 +12,7 @@ export const SITE = {
   location: "Ribeirão Preto, SP",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://paloma-amaral.vercel.app",
   // Renderizados somente quando houver URL confirmada.
-  linkedin: "https://www.linkedin.com/in/palomadias028/" as string,
+  linkedin: "https://www.linkedin.com/in/palomaamaral028/" as string,
   github: "" as string,
 };
 
