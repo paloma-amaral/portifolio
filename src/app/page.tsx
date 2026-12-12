@@ -3,6 +3,7 @@ import { Footer } from "@/components/layout/Footer";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { AgregoSection } from "@/components/sections/AgregoSection";
 import { ProjetosSection } from "@/components/sections/ProjetosSection";
+import { SHOW_PROJECTS } from "@/lib/content";
 import { RotinaSection } from "@/components/sections/RotinaSection";
 import { TimelineSection } from "@/components/sections/TimelineSection";
 import { AboutSection } from "@/components/sections/AboutSection";
@@ -18,7 +19,7 @@ export default function HomePage() {
       <main id="conteudo" className="flex-1">
         <HeroSection />
         <AgregoSection />
-        <ProjetosSection />
+        {SHOW_PROJECTS && <ProjetosSection />}
         <RotinaSection />
         <TimelineSection />
         <AboutSection />

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { CV, SITE } from "@/lib/content";
+import { CV, SITE, SHOW_PROJECTS } from "@/lib/content";
 import { PrintButton } from "@/components/ui/PrintButton";
 
 export const metadata: Metadata = {
@@ -66,14 +66,16 @@ export default function CurriculoPage() {
         ))}
       </section>
 
-      <section className="cv-sec mb-5">
-        <h2 className={H2}>Projetos</h2>
-        <ul className="list-disc space-y-0.5 pl-5">
-          {CV.projects.map((p) => (
-            <li key={p}>{p}</li>
-          ))}
-        </ul>
-      </section>
+      {SHOW_PROJECTS && (
+        <section className="cv-sec mb-5">
+          <h2 className={H2}>Projetos</h2>
+          <ul className="list-disc space-y-0.5 pl-5">
+            {CV.projects.map((p) => (
+              <li key={p}>{p}</li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <section className="cv-sec mb-5">
         <h2 className={H2}>Formação e cursos</h2>

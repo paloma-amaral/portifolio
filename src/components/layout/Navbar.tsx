@@ -3,8 +3,9 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { ThemeToggle } from "@/components/ui/ThemeToggle";
+import { SHOW_PROJECTS } from "@/lib/content";
 
-const LINKS = [
+const ALL_LINKS = [
   { href: "/#agrego", label: "O que agrego" },
   { href: "/#projetos", label: "Projetos" },
   { href: "/#experiencia", label: "Experiência" },
@@ -12,14 +13,18 @@ const LINKS = [
   { href: "/#contato", label: "Contato" },
 ];
 
+const LINKS = ALL_LINKS.filter((l) => SHOW_PROJECTS || l.href !== "/#projetos");
+
 /* Barra inferior do celular. Os ícones usam traço reto, no mesmo tom do restante do site. */
-const TABS = [
+const ALL_TABS = [
   { id: "inicio", label: "Início", icon: "M3 11l9-7 9 7M5 10v10h14V10" },
   { id: "projetos", label: "Projetos", icon: "M3 6h6l2 2h10v11H3z" },
   { id: "experiencia", label: "Experiência", icon: "M3 8h18v12H3zM8 8V4h8v4M3 13h18" },
   { id: "formacao", label: "Formação", icon: "M2 9l10-5 10 5-10 5zM6 11v5l6 3 6-3v-5" },
   { id: "contato", label: "Contato", icon: "M3 5h18v14H3zM3 6l9 7 9-7" },
 ];
+
+const TABS = ALL_TABS.filter((t) => SHOW_PROJECTS || t.id !== "projetos");
 
 function useActiveSection() {
   const [active, setActive] = useState("inicio");
@@ -79,7 +84,7 @@ export function Header() {
         aria-label="Seções"
         className="no-print fixed inset-x-0 bottom-0 z-50 border-t border-[var(--border)] bg-[var(--bg-2)] pb-[env(safe-area-inset-bottom)] md:hidden"
       >
-        <ul className="grid grid-cols-5">
+        <ul className="grid auto-cols-fr grid-flow-col">
           {TABS.map((t) => {
             const on = active === t.id;
             return (

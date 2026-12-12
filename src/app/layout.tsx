@@ -8,7 +8,7 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 const TITLE = `${SITE.name} | ${SITE.role}`;
 const DESCRIPTION =
-  "Analista financeiro e de processos e estudante de Engenharia de Software (UNAERP). Financeiro de 5 empresas e sistema de gestão próprio em produção. Ribeirão Preto, SP.";
+  "Analista financeiro e de processos e estudante de Engenharia de Software (UNAERP). Financeiro de 5 empresas e sistema de gestão do grupo em produção. Ribeirão Preto, SP.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),

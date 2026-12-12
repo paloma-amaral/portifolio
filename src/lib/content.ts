@@ -43,6 +43,9 @@ export const AGREGO = [
 
 export type ProjectLink = { label: string; href: string };
 
+/* Seção "Projetos" escondida por enquanto. Para voltar, troque para true. */
+export const SHOW_PROJECTS: boolean = false;
+
 export const PROJECTS: {
   id: string;
   name: string;
@@ -102,7 +105,7 @@ export const EXPERIENCE: Job[] = [
       "Conferência dos holerites e consolidação da folha por empresa, para saber quanto reservar.",
       "Pesquisa, cotação e implantação do ERP Mogo na nova unidade (cadastros, preços e cardápio) e orientação dos colegas no uso do sistema.",
       "Suporte de TI das empresas, acionando técnico externo apenas quando necessário.",
-      "Desenvolvimento e manutenção do sistema de gestão do grupo (Caroni, em Projetos).",
+      "Desenvolvimento e manutenção do sistema de gestão do grupo (Caroni).",
       "04/2025 a 02/2026: emissão de notas fiscais, caixa, apoio ao financeiro e suporte de informática no escritório.",
     ],
   },
