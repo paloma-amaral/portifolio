@@ -266,7 +266,7 @@ body {
 
 
 /* Carrossel por rolagem com encaixe */
-.snap-row { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 4px 4px 12px; margin: 0 -4px; list-style: none; }
+.snap-row { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 4px 0 12px; margin: 0; list-style: none; }
 .snap-row::-webkit-scrollbar { display: none; }
 .snap-row > * { scroll-snap-align: start; flex: 0 0 min(78%, 300px); }
 @media (min-width: 1024px) { .snap-row { overflow: visible; } .snap-row > * { flex: 1 1 0; } }

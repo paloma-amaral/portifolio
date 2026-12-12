@@ -16,7 +16,7 @@ export function ContactLinks() {
         <li>
           <span className="label mr-2">LinkedIn</span>
           <a className="link-accent" href={SITE.linkedin} target="_blank" rel="noopener noreferrer">
-            {SITE.linkedin.replace(/^https?:\/\//, "")}
+            {SITE.linkedin.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")}
           </a>
         </li>
       )}
