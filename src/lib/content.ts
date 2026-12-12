@@ -10,7 +10,7 @@ export const SITE = {
   cvRole: "Analista Financeiro e de Processos | ERP e Sistemas de Gestão",
   email: "palomaamaral028@gmail.com",
   location: "Ribeirão Preto, SP",
-  relocation: "Mudança para Ribeirão Preto em andamento · disponível para início imediato",
+  relocation: "Disponível para início imediato",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   // Renderizados somente quando houver URL confirmada.
   linkedin: "https://www.linkedin.com/in/palomadias028/" as string,
@@ -27,9 +27,9 @@ export const HERO = {
 export const ABOUT = {
   title: "Quem está por trás do sistema.",
   paragraphs: [
-    "Sou analista administrativa e financeira, com mais de 4 anos de rotina em contas a pagar e a receber, conferência de caixa, conciliação bancária e emissão de notas fiscais. Hoje sou a única pessoa do financeiro de 5 empresas de um mesmo grupo, em 4 segmentos, então a rotina de pagamentos, caixa e emissão de notas passa por mim, com a contabilidade responsável pela parte fiscal.",
+    "Sou analista administrativa e financeira, com mais de 4 anos de rotina em contas a pagar e a receber, conferência de caixa, conciliação bancária e emissão de notas fiscais. Hoje cuido do financeiro de 5 empresas de um mesmo grupo, em 4 segmentos: pagamentos, caixa e emissão de notas, com a contabilidade responsável pela parte fiscal.",
     "Participei de implantações de ERP, treinei usuários e, quando a planilha deixou de dar conta, desenvolvi com apoio de IA o sistema de gestão do grupo, o Caroni, que reúne o que antes ficava em mais de 10 planilhas. Estudo Engenharia de Software na UNAERP (7º período de 8) e busco a área onde finanças e tecnologia se encontram: implantação de sistemas, processos e análise financeira.",
-    "Sou de Pitangueiras (SP) e estou me mudando para Ribeirão Preto.",
+    "Busco, em Ribeirão Preto, oportunidades de crescimento profissional.",
   ],
   principles: [
     { title: "Rotina que funciona sem mim", text: "Documento os processos para que a operação não dependa de uma pessoa só." },
@@ -138,7 +138,7 @@ export const WORKS = [
 export const SYSTEM_CASE = {
   title: "Sistema de gestão financeira e administrativa",
   context:
-    "Um grupo de 5 empresas em 4 segmentos (varejo alimentar, água e gás, locação de máquinas e coleta de resíduos) controlava o financeiro em mais de 10 planilhas que não se comunicavam. As contas mensais dependiam de um lembrete de papel, e a rotina dependia de uma única pessoa.",
+    "Um grupo de 5 empresas em 4 segmentos (varejo alimentar, água e gás, locação de máquinas e coleta de resíduos) controlava o financeiro em mais de 10 planilhas que não se comunicavam. As contas mensais dependiam de um lembrete de papel, e a rotina dependia de controles manuais.",
   did: "Desenvolvi, com apoio de IA, um sistema web único e o mantenho em produção desde 06/2026. Ele reúne contas a pagar, conciliação bancária, conferência de caixa, impostos, folha e escalas, estoque, frota, fichas técnicas de produção e fechamento por empresa e do grupo.",
   results: [
     "Duas pessoas registram os dados todos os dias; a diretoria consulta o sistema como ponto de informação.",
@@ -306,7 +306,7 @@ export const CONTACT = {
 
 export const CV = {
   summary:
-    "Analista administrativa e financeira com mais de 4 anos de experiência em contas a pagar e a receber, conferência de caixa, conciliação bancária, fluxo de caixa e emissão de NF-e, NFC-e e notas de serviço. Responsável pelo financeiro de 5 empresas de um mesmo grupo, em 4 segmentos, com apoio à contabilidade nas rotinas fiscais. Atuação em implantações de ERP e treinamento de usuários. Desenvolvimento e manutenção, em produção, de um sistema de gestão que substituiu mais de 10 planilhas desconectadas, usado diariamente e consultado pela diretoria. Cursando Engenharia de Software (UNAERP, formatura em 07/2027). Mudança para Ribeirão Preto em andamento.",
+    "Analista administrativa e financeira com mais de 4 anos de experiência em contas a pagar e a receber, conferência de caixa, conciliação bancária, fluxo de caixa e emissão de NF-e, NFC-e e notas de serviço. Responsável pelo financeiro de 5 empresas de um mesmo grupo, em 4 segmentos, com apoio à contabilidade nas rotinas fiscais. Atuação em implantações de ERP e treinamento de usuários. Desenvolvimento e manutenção, em produção, de um sistema de gestão que substituiu mais de 10 planilhas desconectadas, usado diariamente e consultado pela diretoria. Cursando Engenharia de Software (UNAERP, formatura em 07/2027). Busco oportunidades de crescimento profissional em Ribeirão Preto e região.",
   objective:
     "Analista Financeiro ou Administrativo, ou Analista de Implantação de ERP e de Processos. CLT ou PJ; presencial, híbrido ou home office; disponibilidade de horários e de viagens.",
   projects: [

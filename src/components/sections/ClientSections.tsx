@@ -1,6 +1,4 @@
 import { SERVICES, WORKS } from "@/lib/content";
-import { Art } from "@/components/ui/Art";
-import { Browser } from "@/components/ui/Device";
 import { Reveal, SpotCard } from "@/components/ui/motion";
 import { SectionHead } from "@/components/ui/SectionHead";
 
@@ -15,17 +13,12 @@ export function ServicesSection() {
   return (
     <section id="servicos" aria-labelledby="titulo-servicos" className="section-wrap section border-t border-[var(--border)]">
       <SectionHead id="titulo-servicos" eyebrow="Por encomenda" title="Sistemas e sites sob medida.">
-        <p>
-          Ainda não atendi clientes. A prova são os trabalhos abaixo e as demonstrações que posso mostrar ao vivo.
-        </p>
+        <p>Sistemas e sites feitos a partir da rotina de quem vai usar, com demonstração ao vivo.</p>
       </SectionHead>
       <div className="grid gap-4 lg:grid-cols-3">
         {SERVICES.map((s, i) => (
           <Reveal key={s.title} delay={i * 0.1}>
             <SpotCard className="flex h-full flex-col">
-              <div className="border-b border-[var(--border)] bg-[var(--bg-3)]">
-                <Art kind={s.art} label={`Ilustração: ${s.title}`} />
-              </div>
               <div className="flex flex-1 flex-col p-6">
                 <h3 className="font-display text-xl font-semibold tracking-tight">{s.title}</h3>
                 <p className="mt-3 text-[var(--text-2)]">{s.text}</p>
@@ -50,10 +43,7 @@ export function WorksSection() {
         {WORKS.map((w, i) => (
           <Reveal key={w.title} delay={i * 0.1}>
             <SpotCard className="h-full p-5">
-              <Browser title={w.title}>
-                <Art kind={w.art} label={`Ilustração: ${w.title}`} />
-              </Browser>
-              <div className="mt-5 flex items-center justify-between gap-3">
+              <div className="flex items-center justify-between gap-3">
                 <h3 className="font-display text-xl font-semibold">{w.title}</h3>
                 <span className="shrink-0 rounded-full border border-[var(--accent)] px-3 py-1 text-xs font-semibold text-[var(--accent)]">
                   {w.status}

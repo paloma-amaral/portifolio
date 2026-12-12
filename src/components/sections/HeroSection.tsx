@@ -1,7 +1,5 @@
 import Image from "next/image";
 import { HERO, SITE, STACK } from "@/lib/content";
-import { Art } from "@/components/ui/Art";
-import { Browser, Phone } from "@/components/ui/Device";
 import { Tilt } from "@/components/ui/motion";
 import Link from "next/link";
 
@@ -64,21 +62,7 @@ export function HeroSection() {
               />
             </div>
 
-            <div className="absolute -left-2 bottom-[-8%] w-[68%] sm:-left-6 lg:-left-10">
-              <Browser title="Sistema de gestão">
-                <Art kind="sistema" label="Ilustração da interface do sistema de gestão" />
-              </Browser>
-            </div>
-
-            <div className="absolute -right-1 bottom-[-14%] hidden w-[22%] sm:block">
-              <Phone>
-                <Art kind="pagar" label="Ilustração da interface no celular" />
-              </Phone>
-            </div>
           </Tilt>
-          <p className="mt-24 text-xs text-[var(--text-3)] sm:mt-28">
-            Ilustração da interface do sistema.
-          </p>
         </div>
       </div>
 

@@ -66,14 +66,11 @@ export function SystemCaseSection() {
         </div>
       </Reveal>
 
-      <Reveal className="mb-10">
-        <ScreenCarousel slides={slides} />
-        {!real && (
-          <p className="mt-4 text-sm text-[var(--text-3)]">
-            Ilustrações da interface. As capturas do ambiente de demonstração, com dados fictícios, entram no lugar delas.
-          </p>
-        )}
-      </Reveal>
+      {real && (
+        <Reveal className="mb-10">
+          <ScreenCarousel slides={slides} />
+        </Reveal>
+      )}
 
       <SystemInside />
 

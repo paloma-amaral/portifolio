@@ -25,7 +25,7 @@ export default function CurriculoPage() {
         <h1 className="font-display font-bold text-3xl">{SITE.name.toUpperCase()}</h1>
         <p className="text-lg">{SITE.cvRole}</p>
         <p className="text-[var(--text-2)]">
-          {SITE.location} (mudança em andamento) |{" "}
+          {SITE.location} |{" "}
           <a className="link-accent" href={`mailto:${SITE.email}`}>
             {SITE.email}
           </a>
